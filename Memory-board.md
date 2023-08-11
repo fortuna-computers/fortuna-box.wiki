@@ -43,7 +43,11 @@ This is the logic that controls which location in which memory chip should be ac
 
 # Construction
 
+Top view:
+
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/f46c44a2-a123-43ed-9f1d-f373e318c668)
+
+Bottom view:
 
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/e7710892-bc5c-408d-8bc4-ad530ba4f409)
 
