@@ -21,10 +21,9 @@ Welcome to the fortuna-box wiki!
 
 The I/O ports are as follows:
 
-+------+-----------+-------------+
-| Port | Direction | Description |
-+------+-----------+-------------+
-| `0`  | Output    | Configure memory manager (bits 0~2: memory bank, bit 3: RAMONLY) |
+ Port | Direction | Description 
+------|-----------|-------------
+ `0`  | Output    | Configure memory manager (bits 0~2: memory bank, bit 3: RAMONLY)
 
 ## Boards
 
