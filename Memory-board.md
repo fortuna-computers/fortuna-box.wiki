@@ -1,3 +1,8 @@
 _(under development)_
 
-![image](https://github.com/andrenho/fortuna-box/assets/84652/8fa97108-b19a-41fe-92fa-d1db6f25cd48)
+![image](https://github.com/andrenho/fortuna-box/assets/84652/2b068215-5a4a-4913-a2f7-b988957caed7)
+
+![image](https://github.com/andrenho/fortuna-box/assets/84652/ca6a7be3-8b16-4f79-8272-142abb1f062c)
+
+![image](https://github.com/andrenho/fortuna-box/assets/84652/85ba573a-e530-4b80-84bb-2bc34b4b889c)
+
