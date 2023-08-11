@@ -13,6 +13,12 @@ The memory is distributed in the following map:
   * The **upper memory** (between `0x4000` and `0xffff`) can be bankswitched in 8 different memory banks.
   * If the register **RAMONLY** is active, then the whole 64kB of memory can be accessed as a single RAM. This is meant primarily to be used by CP/M, but can be used for other pourposes as well. If this mode is activated, backswitching will not work.
 
+Switching between memory banks can be done through an I/O write to port `0x00`. The first 3 bytes set the bank. For example, the following code changes to bank 5:
+
+```z80
+    ld   a, 5
+    out  (0), a
+```
 
 # Schematic
 
