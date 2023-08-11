@@ -15,9 +15,16 @@ The memory is distributed in the following map:
 
 Switching between memory banks can be done through an I/O write to port `0x00`. The first 3 bytes set the bank. For example, the following code changes to bank 5:
 
-```z80
-    ld   a, 5
-    out  (0), a
+```nasm
+    ld   a, 0x5
+    out  (0x0), a
+```
+
+To activate the **RAMONLY** mode, bit 4 of port `0x00` can be written to (1 - activate, 0 - deactivate). For example, this will activate the 64kB or RAM:
+
+```nasm
+    ld   a, 0b1000
+    out  (0x0), a
 ```
 
 # Schematic
