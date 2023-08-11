@@ -2,6 +2,12 @@
 
 # Description
 
+This board provides a maximum of 392 kB of usable RAM, plus an additional 8 kB of ROM.
+
+The memory is distributed in the following map:
+
+
+
 # Schematic
 
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/2b068215-5a4a-4913-a2f7-b988957caed7)
