@@ -25,6 +25,14 @@ The I/O ports are as follows:
 --------|-----------|-------------
  `0x00` | Output    | Configure memory manager (bits 0~2: memory bank, bit 3: RAMONLY)
 
+## Bus
+
+This is the pinout of the bus:
+
+![image](https://github.com/andrenho/fortuna-box/assets/84652/40eb9bf3-0548-4f1d-bac3-b5c36b1ca882)
+
+CPU, memory and debugger use all ports of the bus. Other peripherals (such as serial and storage) use only ports A, B, C and G.
+
 ## Boards
 
 * [CPU board](https://github.com/andrenho/fortuna-box/wiki/CPU-board)
