@@ -29,6 +29,8 @@ To activate the **RAMONLY** mode, bit 4 of port `0x00` can be written to (1 - ac
 
 # Schematic
 
+The **AS6C4008-55PCN** IC will provide 512 kB of RAM, being that 392 kB of these are usable. **AT28C256** provides 32 kB or ROM, of which 8 kB are being used (a AT28C64 could be used in its place, but I didn't had one handy).
+
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/2b068215-5a4a-4913-a2f7-b988957caed7)
 
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/ca6a7be3-8b16-4f79-8272-142abb1f062c)
