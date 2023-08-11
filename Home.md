@@ -1,4 +1,4 @@
-Welcome to the fortuna-box wiki!
+Welcome to the FortunaBox wiki!
 
 ## Specification
 
@@ -27,7 +27,14 @@ The I/O ports are as follows:
 
 ## Boards
 
-## Development
+* [CPU board](https://github.com/andrenho/fortuna-box/wiki/CPU-board)
+* [Memory board](https://github.com/andrenho/fortuna-box/wiki/Memory-board)
+* [Serial board](https://github.com/andrenho/fortuna-box/wiki/Serial-board)
+* [Storage board](https://github.com/andrenho/fortuna-box/wiki/Storage-board)
+* [Video board](https://github.com/andrenho/fortuna-box/wiki/Video-board)
+* [Debugger board](https://github.com/andrenho/fortuna-box/wiki/Debugger-board)
+
+## Developing for the FortunaBox
 
 ## Hacking the box itself
 
