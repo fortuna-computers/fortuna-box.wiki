@@ -2,7 +2,7 @@
 
 # Description
 
-This board provides a maximum of 392 kB of usable RAM, plus an additional 8 kB of ROM.
+This board provides a maximum of 392 kB of usable RAM, plus an additional 8 kB of ROM. The ROM is not writable from the Z80, but it can be written with the debugger (by using the `~ROM_WE` line).
 
 The memory is distributed in the following map: 
 
@@ -33,7 +33,11 @@ The **AS6C4008-55PCN** IC will provide 512 kB of RAM, being that 392 kB of these
 
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/2b068215-5a4a-4913-a2f7-b988957caed7)
 
+This is a 4-in-1 flip-flop that will keep the current bank (first 3 flip-flops) and the RAMONLY status (last flip-flop).
+
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/ca6a7be3-8b16-4f79-8272-142abb1f062c)
+
+This is the logic that controls which location in which memory chip should be accessed, depending on the current bank and the RAMONLY status.
 
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/39fa91ba-31a2-4ea4-a14b-68021b76f6bc)
 
