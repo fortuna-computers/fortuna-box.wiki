@@ -8,4 +8,4 @@ Welcome to the fortuna-box wiki!
 
 ## Hacking the box itself
 
-* [Uploading the debugger](https://github.com/andrenho/fortuna-box/wiki/Uploading-the-debugger)
+* [Uploading the debugger firmware](https://github.com/andrenho/fortuna-box/wiki/Uploading-the-debugger)
