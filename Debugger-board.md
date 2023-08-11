@@ -6,12 +6,11 @@
 
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/56384fa6-3664-4f1c-bf7d-49645c0f46f2)
 
-
 # Construction
 
 Top view:
 
-![image](https://github.com/andrenho/fortuna-box/assets/84652/7519c890-bfc2-4ec6-b1ad-51650ca7a560)
+![image](https://github.com/andrenho/fortuna-box/assets/84652/765bcfd9-b93b-4511-8870-e061b4387d54)
 
 Bottom view:
 
