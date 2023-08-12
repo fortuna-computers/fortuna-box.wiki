@@ -1,4 +1,11 @@
-Welcome to the FortunaBox wiki!
+## Boards
+
+* [CPU board](https://github.com/andrenho/fortuna-box/wiki/CPU-board)
+* [Memory board](https://github.com/andrenho/fortuna-box/wiki/Memory-board)
+* [Serial board](https://github.com/andrenho/fortuna-box/wiki/Serial-board)
+* [Storage board](https://github.com/andrenho/fortuna-box/wiki/Storage-board)
+* [Video board](https://github.com/andrenho/fortuna-box/wiki/Video-board)
+* [Debugger board](https://github.com/andrenho/fortuna-box/wiki/Debugger-board)
 
 ## Hardware Specification
 
@@ -32,15 +39,6 @@ This is the pinout of the bus:
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/40eb9bf3-0548-4f1d-bac3-b5c36b1ca882)
 
 CPU, memory and debugger use all ports of the bus. Other peripherals (such as serial and storage) use only ports A, B, C and G.
-
-## Boards
-
-* [CPU board](https://github.com/andrenho/fortuna-box/wiki/CPU-board)
-* [Memory board](https://github.com/andrenho/fortuna-box/wiki/Memory-board)
-* [Serial board](https://github.com/andrenho/fortuna-box/wiki/Serial-board)
-* [Storage board](https://github.com/andrenho/fortuna-box/wiki/Storage-board)
-* [Video board](https://github.com/andrenho/fortuna-box/wiki/Video-board)
-* [Debugger board](https://github.com/andrenho/fortuna-box/wiki/Debugger-board)
 
 ## Developing for the FortunaBox
 
