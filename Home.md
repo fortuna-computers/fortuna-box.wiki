@@ -1,6 +1,6 @@
 Welcome to the FortunaBox wiki!
 
-## Specification
+## Hardware Specification
 
 ### CPU
 
