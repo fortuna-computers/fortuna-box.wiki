@@ -13,6 +13,7 @@ PC client <-> PC server | PC server <-> Debugger board
 Description | PC client <-> PC server | PC server <-> Debugger board
 ------------|------------------------|-----------------------------
 Ok          |204                     | +
+Error parsing request | 500 { "error": "Buffer overflow" } | x V (each letter indicates an error type) |
 Error writing memory | 500 { "failedAddress": 0x1235 } | - 1235 |
 Successful memory read | 200 { "data": [0xab, 0xcd] } | + 2 ab cd
 Test success | 200 { "test1": true, ... } | + +a ...
