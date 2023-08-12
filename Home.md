@@ -44,4 +44,5 @@ CPU, memory and debugger use all ports of the bus. Other peripherals (such as se
 
 ## Hacking the box itself
 
+
 * [Uploading the debugger firmware](https://github.com/andrenho/fortuna-box/wiki/Uploading-the-debugger-firmware)
