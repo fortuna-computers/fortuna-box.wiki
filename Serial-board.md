@@ -2,6 +2,22 @@
 
 # Description
 
+The serial board provides a UART (serial) interface, which can be connected to an external computer or terminal. This board provides low level access to the serial interface IC MC68B50. Understanding of the commands for this IC in the datasheet is fundamental to be able to interact with it.
+
+This board provide raw serial lines (RX and TX), and it can communicate with a computer by using a 5V FTDI cable [like this](https://www.sparkfun.com/products/9718).
+
+Two LEDs show the communication state of both the RX and TX lines.
+
+This board uses the following I/O ports:
+
+-----|-----------|------------
+Port | Direction | Description
+-----|-----------|------------
+`0x1`| Write     | Write to the config register in 68B50
+`0x1`| Read      | Read from the state register in 68B50
+`0x5`| Write     | Write to the serial line (TX)
+`0x5`| Read      | Read from the serial line (RX)
+
 # Schematic
 
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/297b326b-8751-4d8f-a936-8c56ee69ca52)
