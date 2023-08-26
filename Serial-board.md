@@ -12,7 +12,6 @@ Two LEDs show the communication state of both the RX and TX lines.
 
 This board uses the following I/O ports:
 
------|-----------|------------
 Port | Direction | Description
 -----|-----------|------------
 `0x1`| Write     | Write to the config register in 68B50
