@@ -21,7 +21,11 @@ Port | Direction | Description
 
 # Schematic
 
+The serial IC is connected to the bus and to the FTDI pins. It'll fire a CPU interrupt when a byte is received.
+
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/297b326b-8751-4d8f-a936-8c56ee69ca52)
+
+The LEDs light up when communication is taking place - one LED for TX and the other for RX.
 
 ![image](https://github.com/andrenho/fortuna-box/assets/84652/e4219b96-0b9a-4ca8-9e2a-c9bffbd4ec0c)
 
