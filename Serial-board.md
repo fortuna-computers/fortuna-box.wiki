@@ -4,7 +4,9 @@
 
 The serial board provides a UART (serial) interface, which can be connected to an external computer or terminal. This board provides low level access to the serial interface IC MC68B50. Understanding of the commands for this IC in the datasheet is fundamental to be able to interact with it.
 
-This board provide raw serial lines (RX and TX), and it can communicate with a computer by using a 5V FTDI cable [like this](https://www.sparkfun.com/products/9718).
+This board provide raw serial lines (RX and TX), and it can communicate with a computer by using a 5V FTDI cable [like this](https://www.sparkfun.com/products/9718). The pins in the back provide an interface that matches the FTDI cable pinout.
+
+The serial communication uses the 8N1 format, at 115200 baud.
 
 Two LEDs show the communication state of both the RX and TX lines.
 
