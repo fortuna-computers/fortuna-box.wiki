@@ -47,7 +47,7 @@ CPU, memory and debugger use all ports of the bus. Other peripherals (such as se
 
 ## Developing for the FortunaBox
 
-## Hacking the box itself
+## Advanced
 
 * [Communication protocol](https://github.com/andrenho/fortuna-box/wiki/Communication-Protocol) between the PC debugger client and server, and the debugger board
 * [Uploading the debugger firmware](https://github.com/andrenho/fortuna-box/wiki/Uploading-the-debugger-firmware)
