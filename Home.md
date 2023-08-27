@@ -45,8 +45,6 @@ This is the pinout of the bus:
 
 CPU, memory and debugger use all ports of the bus. Other peripherals (such as serial and storage) use only ports A, B, C and G.
 
-## Developing for the FortunaBox
-
 ## Advanced
 
 * [Communication protocol](https://github.com/andrenho/fortuna-box/wiki/Communication-Protocol) between the PC debugger client and server, and the debugger board
