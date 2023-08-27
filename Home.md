@@ -7,6 +7,11 @@
 * [Video board](https://github.com/andrenho/fortuna-box/wiki/Video-board)
 * [Debugger board](https://github.com/andrenho/fortuna-box/wiki/Debugger-board)
 
+## BIOS
+
+* [Monitor](https://github.com/andrenho/fortuna-box/wiki/Monitor)
+* [System calls](https://github.com/andrenho/fortuna-box/wiki/BIOS-system-calls)
+
 ## Hardware Specification
 
 ### CPU
