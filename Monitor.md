@@ -34,6 +34,9 @@ stateDiagram-v2
     WRITE_TO_RAM --> WRITE_TO_RAM : hex
     WRITE_TO_RAM --> [*] : enter
     addr --> wait_for_jmp : r
-    wait_for_jmp --> JUMP : enter
     JUMP --> [*]
+    wait_for_jmp --> JUMP : enter
+    addr --> wait_for_io : i
+    wait_for_io --> INPUT : enter
+    INPUT --> [*]
 ```
