@@ -17,3 +17,10 @@ Example command | Action
 `1000 r`        | Jump to address and run (exit monitor)
 `5 i`           | Read from I/O port
 `5:6a i`        | Write to I/O port
+
+### State machine for monitor
+
+```mermaid
+stateDiagram;
+    [*] --> Still
+```
