@@ -21,6 +21,19 @@ Example command | Action
 ### State machine for monitor
 
 ```mermaid
-stateDiagram;
-    [*] --> Still
+stateDiagram-v2
+    [*] --> addr : hex
+    [*] --> wait_for_values : colon
+    addr --> PRINT_RAM : enter
+    addr --> wait_for_end_addr : dot
+    wait_for_end_addr --> print_ram : hex
+    print_ram --> PRINT_RAM : enter
+    PRINT_RAM --> [*]
+    addr --> wait_for_values : colon
+    wait_for_values --> WRITE_TO_RAM : hex
+    WRITE_TO_RAM --> WRITE_TO_RAM : hex
+    WRITE_TO_RAM --> [*] : enter
+    addr --> wait_for_jmp : r
+    wait_for_jmp --> JUMP : enter
+    JUMP --> [*]
 ```
