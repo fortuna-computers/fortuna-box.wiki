@@ -34,9 +34,12 @@ stateDiagram-v2
     write_values --> WRITE_MEM2 : hex
     WRITE_MEM2 --> write_values
     write_values --> [*] : enter
-    [*] --> RUN : r+hex+enter
-    [*] --> INPUT : r+hex+enter
-    [*] --> OUTPUT : r+hex+colon+hex+enter
+    [*] --> run: r
+    run --> RUN : hex+enter
+    [*] --> input : i
+    input --> INPUT : hex+enter
+    [*] --> output : o
+    output --> OUTPUT : hex+colon+hex+enter
     RUN --> [*]
     INPUT --> [*]
     OUTPUT --> [*]
