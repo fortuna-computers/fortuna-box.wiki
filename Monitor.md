@@ -24,8 +24,10 @@ Example command | Action
 stateDiagram-v2
     [*] --> addr : hex
     addr --> PRINT_MEM : enter
-    addr --> PRINT_MEM : dot+hex+enter
-    addr --> WRITE_MEM : colon+hex+enter
+    addr --> mem_read : dot
+    addr --> mem_write : colon
+    mem_read --> PRINT_MEM : hex+enter
+    mem_write --> WRITE_MEM : hex+enter
     PRINT_MEM --> [*]
     WRITE_MEM --> [*]
     [*] --> write_values : colon
