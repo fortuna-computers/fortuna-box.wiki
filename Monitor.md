@@ -30,7 +30,7 @@ stateDiagram-v2
     addr --> mem_write : colon
     mem_read --> PRINT_MEM : hex+enter
     mem_write --> WRITE_MEM : hex
-    WRITE_MEM --> mem_write : space
+    WRITE_MEM --> WRITE_MEM : hex
     PRINT_MEM --> [*]
     WRITE_MEM --> [*]
     [*] --> run: r
