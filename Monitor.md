@@ -24,6 +24,7 @@ Example command | Action
 ```mermaid
 stateDiagram-v2
     [*] --> addr : hex
+    [*] --> mem_write : colon
     addr --> PRINT_MEM : enter
     addr --> mem_read : dot
     addr --> mem_write : colon
