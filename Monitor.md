@@ -29,13 +29,10 @@ stateDiagram-v2
     addr --> mem_read : dot
     addr --> mem_write : colon
     mem_read --> PRINT_MEM : hex+enter
-    mem_write --> WRITE_MEM : hex+enter
+    mem_write --> WRITE_MEM : hex
+    WRITE_MEM --> mem_write : space
     PRINT_MEM --> [*]
     WRITE_MEM --> [*]
-    [*] --> write_values : colon
-    write_values --> WRITE_MEM2 : hex
-    WRITE_MEM2 --> write_values
-    write_values --> [*] : enter
     [*] --> run: r
     run --> RUN : hex+enter
     [*] --> input : i
