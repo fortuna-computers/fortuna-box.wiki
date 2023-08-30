@@ -14,3 +14,9 @@ System call | Parameters | Description
 System call | Parameters | Description
 ------------|------------|-------------
 `SYS_COMPARE_16` | DE, HL - values | Compare values in DE, HL - set flags accordingly
+
+## Strings
+
+System call | Parameters | Return value | Description
+------------|------------|--------------|-------------
+`SYS_STRFIND` | A - needle, HL - haystack | HL - position, Carry=0 - found | Find a char in a string
