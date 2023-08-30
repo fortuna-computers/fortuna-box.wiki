@@ -14,9 +14,10 @@ Example command | Action
 `4f.5a`         | Show data between memory locations
 `30:a0`         | Write data to memory location
 `:a1 a2 a3`     | Continue writing multiple bytes to memory location
-`r 1000`        | Jump to address and run (exit monitor)
 `i 5`           | Read from I/O port
 `o 5:6a`        | Write to I/O port
+`r 1000`        | Jump to address and run (exit monitor)
+`x`             | Return from monitor
 
 ### State machine for monitor
 
