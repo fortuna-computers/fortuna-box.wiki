@@ -8,3 +8,9 @@ System call | Parameters | Description
 `SYS_PRINT`   | HL - string | Print a null-terminated string
 `SYS_INPUT`   | A - max string size, HL - buffer pointer | Read an input from the user
 `SYS_PRINTHEX` | A - number of digits, DE - value | Print the value in hexadecimal format
+
+## Arithmetic
+
+System call | Parameters | Description
+------------|------------|-------------
+`SYS_COMPARE_16` | DE, HL - values | Compare values in DE, HL - set flags accordingly
