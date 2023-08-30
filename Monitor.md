@@ -42,4 +42,6 @@ stateDiagram-v2
     RUN --> [*]
     INPUT --> [*]
     OUTPUT --> [*]
+    [*] --> EXIT_MONTOR : x+enter
+    EXIT_MONITOR --> [*]
 ```
