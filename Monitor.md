@@ -32,7 +32,7 @@ stateDiagram-v2
     mem_write --> WRITE_MEM : hex
     WRITE_MEM --> WRITE_MEM : hex
     PRINT_MEM --> [*]
-    WRITE_MEM --> [*]
+    WRITE_MEM --> [*] : enter
     [*] --> run: r
     run --> RUN : hex+enter
     [*] --> input : i
