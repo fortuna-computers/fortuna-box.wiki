@@ -12,8 +12,9 @@ POST /step?nmi=false    |               | { "pc": 123 }   | S                   
 POST /step?nmi=true     |               | { "pc": 123, "af": 4123, "bc": 42312 } | N  | + 123 4123 42312 ...
 POST /reset             |               |                 | X                         | +
 POST /breakpoint/{BKP}  |               | [{BKP}, 123, ...] | B {BKP}                 | + {BKP} 123 ...
-POST /next              |               |                 | n                         | +
-POST /run               |               |                 | D                         | +
+POST /next              |               | { "state": "running" } | n                  | + 0
+POST /next              |               | { "state": "breakpoint-hit", "pc": 123, ...} | n | + 1 123 ...
+POST /run               |               | { "state": "running" } | D                  | + 1 123
 
 If emulator is running then the following responses are possible:
 
