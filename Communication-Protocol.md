@@ -19,7 +19,7 @@ If emulator is running then the following responses are possible:
 
 Web client <-> Server   | Request Body  | Response        | Server <-> Debugger board | Response
 ------------------------|---------------|-----------------|---------------------------|---------
-GET /run-state          |               | { "state": "running" } | ?                  | + r
-GET /run-state          |               | { "state": "breakpoint-hit", "pc": 123 } | ? | + b 123
-GET /run-state          |               | { "state": "uart", "chars": [12, 23, 24 ] | ? | + u 12 23 24
+GET /run-state          |               | { "state": "running" } | ?                  | + 0
+GET /run-state          |               | { "state": "breakpoint-hit", "pc": 123 } | ? | + 1 123
+GET /run-state          |               | { "state": "uart", "chars": [12, 23, 24 ] | ? | + 2 12 23 24
 POST /pause             |               |                 | x                         | + 123
