@@ -36,6 +36,10 @@ The I/O ports are as follows:
  Port   | Direction | Description 
 --------|-----------|-------------
  `0x00` | Output    | Configure memory manager (bits 0~2: memory bank, bit 3: RAMONLY)
+ `0x01` | Write     | Write to the config register in 68B50
+ `0x01` | Read      | Read from the state register in 68B50
+ `0x05` | Write     | Write to the serial line (TX)
+ `0x05` | Read      | Read from the serial line (RX)
 
 ## Bus
 
