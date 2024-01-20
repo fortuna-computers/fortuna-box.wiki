@@ -1,3 +1,5 @@
+* [Installing and running the emulator](https://github.com/andrenho/fortuna-box/wiki/Installing-and-running-the-emulator)
+
 ## Boards
 
 * [CPU board](https://github.com/andrenho/fortuna-box/wiki/CPU-board)
